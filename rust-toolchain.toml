@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[toolchain]
+channel = "stable"
+components = ["rustfmt", "clippy"]
+targets = ["wasm32v1-none", "wasm32-unknown-unknown"]
